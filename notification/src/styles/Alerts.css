@@ -1,0 +1,319 @@
+/* ============================================
+   ALERT & ERROR MESSAGES STYLING
+   ============================================ */
+
+.alert {
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 1.5;
+  animation: slideDown 0.3s ease-out;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================
+   ERROR ALERT
+   ============================================ */
+.alert-error {
+  background-color: #fee;
+  color: #c33;
+  border: 2px solid #fcc;
+  border-left: 5px solid #c33;
+}
+
+.alert-error .alert-message {
+  font-weight: 500;
+}
+
+/* ============================================
+   SUCCESS ALERT
+   ============================================ */
+.alert-success {
+  background-color: #efe;
+  color: #3c3;
+  border: 2px solid #cfc;
+  border-left: 5px solid #3c3;
+}
+
+.alert-success .alert-icon {
+  color: #0a0;
+}
+
+/* ============================================
+   WARNING ALERT
+   ============================================ */
+.alert-warning {
+  background-color: #ffd;
+  color: #b7810f;
+  border: 2px solid #ffb;
+  border-left: 5px solid #f0a400;
+}
+
+.alert-warning .alert-icon {
+  color: #f0a400;
+}
+
+/* ============================================
+   INFO ALERT
+   ============================================ */
+.alert-info {
+  background-color: #e7f3ff;
+  color: #004aff;
+  border: 2px solid #b3d9ff;
+  border-left: 5px solid #004aff;
+}
+
+.alert-info .alert-icon {
+  color: #004aff;
+}
+
+/* ============================================
+   PASSWORD EXPIRY ALERTS
+   ============================================ */
+.password-expiry-alert {
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  animation: slideDown 0.3s ease-out;
+  flex-wrap: wrap;
+}
+
+.password-expiry-alert.alert-critical {
+  background-color: #ffe0e0;
+  border: 2px solid #ff4444;
+  border-left: 5px solid #c00;
+}
+
+.password-expiry-alert.alert-critical .alert-message {
+  color: #c00;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.password-expiry-alert.alert-warning {
+  background-color: #fff4e6;
+  border: 2px solid #ffb84d;
+  border-left: 5px solid #ff8800;
+}
+
+.password-expiry-alert.alert-warning .alert-message {
+  color: #ff8800;
+  font-weight: 600;
+}
+
+.password-expiry-alert.alert-info {
+  background-color: #e7f3ff;
+  border: 2px solid #b3d9ff;
+  border-left: 5px solid #004aff;
+}
+
+.password-expiry-alert.alert-info .alert-message {
+  color: #004aff;
+  font-weight: 500;
+}
+
+.password-expiry-alert .alert-content {
+  flex: 1;
+  min-width: 250px;
+}
+
+.password-expiry-alert .alert-message {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.password-expiry-alert .alert-countdown {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-top: 5px;
+}
+
+.password-expiry-alert .alert-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ============================================
+   ALERT COMPONENTS STRUCTURE
+   ============================================ */
+.alert-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.alert-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.alert-message {
+  margin: 0;
+}
+
+.alert-close {
+  background: none;
+  border: none;
+  color: currentColor;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.alert-close:hover {
+  opacity: 1;
+}
+
+/* ============================================
+   ALERT BUTTONS
+   ============================================ */
+.btn-alert {
+  padding: 8px 16px;
+  background: currentColor;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.password-expiry-alert.alert-critical .btn-alert {
+  background: #c00;
+}
+
+.password-expiry-alert.alert-critical .btn-alert:hover {
+  background: #a00;
+  transform: translateY(-1px);
+}
+
+.password-expiry-alert.alert-warning .btn-alert {
+  background: #ff8800;
+}
+
+.password-expiry-alert.alert-warning .btn-alert:hover {
+  background: #e67e00;
+  transform: translateY(-1px);
+}
+
+.password-expiry-alert.alert-info .btn-alert {
+  background: #004aff;
+}
+
+.password-expiry-alert.alert-info .btn-alert:hover {
+  background: #0039cc;
+  transform: translateY(-1px);
+}
+
+.btn-dismiss {
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.1);
+  border: 1px solid currentColor;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.btn-dismiss:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 600px) {
+  .alert {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .alert-close {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+  }
+
+  .password-expiry-alert {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .password-expiry-alert .alert-actions {
+    justify-content: flex-start;
+  }
+
+  .btn-alert,
+  .btn-dismiss {
+    width: 100%;
+  }
+}
+
+/* ============================================
+   STACKED ALERTS (Multiple alerts)
+   ============================================ */
+.alerts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.alerts-container .alert {
+  margin-bottom: 0;
+}
+
+/* ============================================
+   VALIDATION ERROR IN FORM
+   ============================================ */
+.form-error-message {
+  color: #c33;
+  font-size: 13px;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.form-group.has-error input,
+.form-group.has-error textarea {
+  border-color: #c33;
+  background-color: #fff9f9;
+}
+
+.form-group.has-error label {
+  color: #c33;
+}
